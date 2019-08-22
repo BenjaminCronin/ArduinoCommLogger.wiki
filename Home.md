@@ -32,8 +32,9 @@ The software will begin to log all serial communications into a file in the prov
 You can press the enter key at any time to save the log file and exit the program. Closing the program with the `X` at the upper right (Windows) or the red dot in the upper left (Mac) will not save the log file. 
 ### Future Development
 * Safe saving: preserve log files in their current state after program crash or unexpected shutdown. 
-* Multi-word startup commands
-* Intra-run commands: send serial commands to the Arduino during logging
-* File type choice: save as a .log or .txt instead of strictly as a .csv
+* Multi-word startup commands.
+* Intra-run commands: send serial commands to the Arduino during logging.
+* File type choice: save as a .log or .txt instead of strictly as a .csv.
+* Expand control over logging: Initial Arduino lopsided handshake can be either saved and written to the log or discarded, choose to record the response to initial commands.
 
 This open source software is licensed under the GNU General Public License v3.0. 
