@@ -21,7 +21,7 @@ Enter an positive or negative letter, word, or phrase to indicate a decision on 
 ##### Accepted Negative Answers
 ```"n", "no", "nah", "nope", "no man", "not today"```
 #### Comma Separated Commands
-Enter a list of comma separated commands to send to the Arduino device directly after connection and lopsided handshake have occurred (See ArduinoCommLogger Communication Protocol). 
+Enter a list of comma separated commands to send to the Arduino device directly after connection and lopsided handshake have occurred (See [ArduinoCommLogger Communication Protocol](https://github.com/BenjaminCronin/ArduinoCommLogger/wiki/ArduinoCommLogger-Communication-Protocol)). 
 Examples: `1, 3`
 `on, start`   
 Commands will be issued sequentially at the greatest possible speed and as soon as possible after opening the serial port with the Arduino. 
